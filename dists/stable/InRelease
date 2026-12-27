@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sun, 27 Dec 2026 16:50:12 +0000
+Description: Ivy's own packages
+Label: Ivy
+Origin: Ivy
+Suite: stable
+MD5Sum:
+ 1a33ead029fd5b1d4ed9d9a8a9697c3a             3597 main/binary-amd64/Packages
+ 3713579ee4f5823feea198e031ca837d             1815 main/binary-amd64/Packages.gz
+SHA1:
+ 334e6d11cb476002461f71c1b6fc536c2fb45bb8             3597 main/binary-amd64/Packages
+ 4b3669ed72c3f33fe35cd7c712dceb25f0bc513e             1815 main/binary-amd64/Packages.gz
+SHA256:
+ ca75ea082d8d79ca02971945eb19ae68708b751180a19830a052c33c5b0d5ae2             3597 main/binary-amd64/Packages
+ 5a59c89b177a2d5b7c0f0e396da0433f724c71e12a8166982cbc86a6879425b1             1815 main/binary-amd64/Packages.gz
+SHA512:
+ d7aa6e1649649208bf34e70ad722585d66a5d071513d12b06e289e1809ca74f9f312a1a51a7a889fd0970ff0526287b435bf2ee2bc59750ffcd801dd902b8f78             3597 main/binary-amd64/Packages
+ 62a29bdb8ef20e4f75562ee4976ee8d920f0d6ae24b9a8150d0bd946aba66f24e1bdd2af6623f801193654a2efe54a5e9d4ea4f85752bfeabf83d18241c44898             1815 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSjjwi1o4zhEU6X2E1rUTf0PDulrwUCazFBxAAKCRBrUTf0PDul
+r3N3AP4sHjoMe+lQkX8CMuyHNWHaC6w+RHgiASFr8+xxFd4+CQD/VjJblUO6DEds
+LHwXGDWRv9fH+9Z30D+3HR4O0PHzhQM=
+=GcBi
+-----END PGP SIGNATURE-----
