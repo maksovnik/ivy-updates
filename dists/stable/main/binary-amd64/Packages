@@ -1,24 +1,5 @@
 Package: ivy-desktop
 Architecture: amd64
-Version: 2026.12.27.1726
-Priority: optional
-Section: x11
-Maintainer: Ivy <ivy@invalid>
-Installed-Size: 38272
-Depends: python3 (>= 3.13), python3 (<< 3.14), systemd-timesyncd, dbus-user-session, polkitd, libpam-systemd, lxpolkit, iproute2, procps, iputils-ping, psmisc, pciutils, pci.ids, usbutils, xdg-user-dirs, xdg-utils, dconf-gsettings-backend, gsettings-desktop-schemas, python3-gi, gir1.2-gtk-4.0, libgtk4-layer-shell0, gir1.2-gtk4layershell-1.0, sudo, ca-certificates, zstd, unattended-upgrades, bash-completion, nano, less, curl, firmware-misc-nonfree, firmware-linux-free, mbpfan, lm-sensors, brightnessctl, zram-tools, network-manager, wpasupplicant, iw, rfkill, network-manager-applet, nm-connection-editor, pipewire, pipewire-pulse, pipewire-alsa, wireplumber, pavucontrol, greetd, labwc, libgl1-mesa-dri, libegl-mesa0, wlopm, xwayland, waybar, fuzzel, foot, foot-terminfo, mako-notifier, libnotify-bin, swaybg, gtklock, swayidle, wlogout, xdg-desktop-portal-wlr, grim, slurp, wl-clipboard, wlr-randr, thunar, gvfs, udisks2, imv, mpv, papirus-icon-theme, adwaita-icon-theme, gnome-themes-extra, librsvg2-common, fonts-inter, fonts-jetbrains-mono, fonts-font-awesome, fonts-noto-color-emoji, fonts-dejavu-core, chromium, profile-sync-daemon
-Recommends: ivy-model
-Filename: pool/main/ivy-desktop_2026.12.27.1726_amd64.deb
-Size: 6272568
-MD5sum: 73bc85c0c49c065fcda56477d157aed4
-SHA1: 3ca4ab3750cc5df4ff794edb3103e6035ec20a61
-SHA256: 1b1b8664e924c8bd67d58614f5907c3af211b3f87fc549d06dc4a8ea9ffca71b
-SHA512: f1f88e4a7e53a5b7fb774c3308597f8df92843c16ecb2394e328a3eb2d43a0f4012a6a03b99aaa6f42ad91d60d99b46f5fc5373f112991e5720e88672797ed98
-Description: Ivy desktop: a light, modern desktop for old iMacs
- The Ivy desktop (labwc, top bar, dock), Ivy Assistant, Ivy Settings, the look,
- the browser settings and the update source for Ivy's own updates.
-
-Package: ivy-desktop
-Architecture: amd64
 Version: 2026.12.27.1737
 Priority: optional
 Section: x11
@@ -55,25 +36,24 @@ Description: Ivy desktop: a light, modern desktop for old iMacs
  The Ivy desktop (labwc, top bar, dock), Ivy Assistant, Ivy Settings, the look,
  the browser settings and the update source for Ivy's own updates.
 
-Package: ivy-imac2010
-Architecture: all
-Version: 2026.12.27.1726
+Package: ivy-desktop
+Architecture: amd64
+Version: 2026.12.27.1932
 Priority: optional
-Section: kernel
+Section: x11
 Maintainer: Ivy <ivy@invalid>
-Installed-Size: 52
-Provides: ivy-model
-Depends: ivy-desktop, firmware-amd-graphics, firmware-atheros
-Conflicts: ivy-imac2012
-Replaces: ivy-imac2012
-Filename: pool/main/ivy-imac2010_2026.12.27.1726_all.deb
-Size: 2160
-MD5sum: 2aef935d3430e27a75c2d9edb66e3ac4
-SHA1: aad8656d2406a1d1a4127b25bb6ebc84ab3dc9aa
-SHA256: 2a77985c6338dd83ce5e412232d06eacb6097ad81cdeca731e1ad80e585020a4
-SHA512: a9a0c7a5a633cf9d31d6fcc8d9dcb6f0a998676a4053d0ea0c85924f7398cff7655a7d3d3535069ae7839b975560a31d440ad4071ad38c98a0a6f89a572a4670
-Description: Ivy: drivers and fixes for the Mid 2010 iMac 21.5" (iMac11,2: Core i3/i5 Clarkdale, Radeon HD 4670)
- Graphics and Wi-Fi drivers, boot settings and workarounds for this Mac model.
+Installed-Size: 38280
+Depends: python3 (>= 3.13), python3 (<< 3.14), systemd-timesyncd, dbus-user-session, polkitd, libpam-systemd, lxpolkit, iproute2, procps, iputils-ping, psmisc, pciutils, pci.ids, usbutils, xdg-user-dirs, xdg-utils, dconf-gsettings-backend, gsettings-desktop-schemas, python3-gi, gir1.2-gtk-4.0, libgtk4-layer-shell0, gir1.2-gtk4layershell-1.0, sudo, ca-certificates, zstd, unattended-upgrades, bash-completion, nano, less, curl, firmware-misc-nonfree, firmware-linux-free, mbpfan, lm-sensors, brightnessctl, zram-tools, network-manager, wpasupplicant, iw, rfkill, network-manager-applet, nm-connection-editor, pipewire, pipewire-pulse, pipewire-alsa, wireplumber, pavucontrol, greetd, labwc, libgl1-mesa-dri, libegl-mesa0, wlopm, xwayland, waybar, fuzzel, foot, foot-terminfo, mako-notifier, libnotify-bin, swaybg, gtklock, swayidle, wlogout, xdg-desktop-portal-wlr, grim, slurp, wl-clipboard, wlr-randr, thunar, gvfs, udisks2, imv, mpv, papirus-icon-theme, adwaita-icon-theme, gnome-themes-extra, librsvg2-common, fonts-inter, fonts-jetbrains-mono, fonts-font-awesome, fonts-noto-color-emoji, fonts-dejavu-core, chromium, profile-sync-daemon
+Recommends: ivy-model
+Filename: pool/main/ivy-desktop_2026.12.27.1932_amd64.deb
+Size: 6273248
+MD5sum: 5bd343bc698f72f530a4a626018efefd
+SHA1: 2a4af1c0470aec4464f743184d7a0189b7ada273
+SHA256: cea2915b7076d7fb305b9fbd1614f16d61976940727d05894313c0d0bf06c2ca
+SHA512: 956b85fedebe5d4cd9d1cb75f3da135a1f4eb8d01cb0beed9ad30b14bf1454740b0f5655de685c7856cbb7344851ce9ee534fe12f1b50af29413aa3cebf0787c
+Description: Ivy desktop: a light, modern desktop for old iMacs
+ The Ivy desktop (labwc, top bar, dock), Ivy Assistant, Ivy Settings, the look,
+ the browser settings and the update source for Ivy's own updates.
 
 Package: ivy-imac2010
 Architecture: all
@@ -115,24 +95,24 @@ SHA512: 6a0019ba24acc4354ee616b89e53ed893806e2aadcd0eb1b5c324d6d89b3570b3f5939d0
 Description: Ivy: drivers and fixes for the Mid 2010 iMac 21.5" (iMac11,2: Core i3/i5 Clarkdale, Radeon HD 4670)
  Graphics and Wi-Fi drivers, boot settings and workarounds for this Mac model.
 
-Package: ivy-imac2012
+Package: ivy-imac2010
 Architecture: all
-Version: 2026.12.27.1726
+Version: 2026.12.27.1932
 Priority: optional
 Section: kernel
 Maintainer: Ivy <ivy@invalid>
-Installed-Size: 20
+Installed-Size: 52
 Provides: ivy-model
-Depends: ivy-desktop, linux-headers-amd64, dkms, broadcom-sta-dkms, firmware-brcm80211
-Conflicts: ivy-imac2010
-Replaces: ivy-imac2010
-Filename: pool/main/ivy-imac2012_2026.12.27.1726_all.deb
-Size: 1312
-MD5sum: 25784d667ddcb06f83c682257dd69829
-SHA1: a2449355df489e8922b9633eb91c71c33511acbb
-SHA256: 56d8d26900d4c4d641529472dd51e78cc56109d6797bffecdac353eb298bc4e4
-SHA512: 8189a53363f385d128914831c32c1a32fa8f9eace240a1e2133045680920cd78a561d82959a58580686642c7d1e50b837d5196ba03c2fc4c4d4839614c2d356c
-Description: Ivy: drivers and fixes for the Late 2012 iMac 21.5" (iMac13,1: Core i5-3330S, GeForce GT 640M, 8 GB)
+Depends: ivy-desktop, firmware-amd-graphics, firmware-atheros
+Conflicts: ivy-imac2012
+Replaces: ivy-imac2012
+Filename: pool/main/ivy-imac2010_2026.12.27.1932_all.deb
+Size: 2160
+MD5sum: b558cd3e24054cbe0c445b0d21725fd3
+SHA1: 57632317589522e9b621ec89049fc522818f75c0
+SHA256: 39d51580b5655dd9218a9c1db2fc6d7c71be85fb4a0d6f5bddac8ab55c2907af
+SHA512: e035669c7bb1ffa79f0587f3acb91abf4b5c7711fa7b8138fa0a8357ebcc2fc3ea9f13f74a11150b558d9d7c622ae8de668e17ef60db7c7aaa6c3f0d77f34c4f
+Description: Ivy: drivers and fixes for the Mid 2010 iMac 21.5" (iMac11,2: Core i3/i5 Clarkdale, Radeon HD 4670)
  Graphics and Wi-Fi drivers, boot settings and workarounds for this Mac model.
 
 Package: ivy-imac2012
@@ -172,6 +152,26 @@ MD5sum: c3f3a888d8e549de54fea4299df7bb64
 SHA1: 1544bfa83a99572913a2f7336a2f5d8ae943d0d2
 SHA256: 89de0499220363ad8781a93336a133bf23f1bcd88ce5d7483206d31381110486
 SHA512: 416b271b9ae16cc4afcd25bed8071ce8ff813b1734f35595e3a90d2aa26be27704075336d427ab6a23f119ce8927a98d356bf40ba60e9cac212babc9e4a3f309
+Description: Ivy: drivers and fixes for the Late 2012 iMac 21.5" (iMac13,1: Core i5-3330S, GeForce GT 640M, 8 GB)
+ Graphics and Wi-Fi drivers, boot settings and workarounds for this Mac model.
+
+Package: ivy-imac2012
+Architecture: all
+Version: 2026.12.27.1932
+Priority: optional
+Section: kernel
+Maintainer: Ivy <ivy@invalid>
+Installed-Size: 20
+Provides: ivy-model
+Depends: ivy-desktop, linux-headers-amd64, dkms, broadcom-sta-dkms, firmware-brcm80211
+Conflicts: ivy-imac2010
+Replaces: ivy-imac2010
+Filename: pool/main/ivy-imac2012_2026.12.27.1932_all.deb
+Size: 1312
+MD5sum: 5db9286d3e4279e0fbb6a20fa1a7d0e9
+SHA1: 6163aeb2773072c0d47c0e949f765d9bd8883d52
+SHA256: b5fc9ef41af214d91d720b23e8b706a7259ca170b587293f6b1a7e28b0e7eadf
+SHA512: 1816b23150743a74fd1c018aaa727f5a341a12b7f6e14ac1c9087c0f8ea69d2b470fffb91f23ddcff9b2e664808899039ccd78455cd21cce92c3f9ee97d4559d
 Description: Ivy: drivers and fixes for the Late 2012 iMac 21.5" (iMac13,1: Core i5-3330S, GeForce GT 640M, 8 GB)
  Graphics and Wi-Fi drivers, boot settings and workarounds for this Mac model.
 
