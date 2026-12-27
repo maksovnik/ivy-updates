@@ -1,20 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sun, 27 Dec 2026 16:50:12 +0000
+Date: Sun, 27 Dec 2026 16:58:36 +0000
 Description: Ivy's own packages
 Label: Ivy
 Origin: Ivy
 Suite: stable
 MD5Sum:
- 1a33ead029fd5b1d4ed9d9a8a9697c3a             3597 main/binary-amd64/Packages
- 3713579ee4f5823feea198e031ca837d             1815 main/binary-amd64/Packages.gz
+ 36e904ba891495767a09b72e1d3d22a4             1100 Release
+ a319d9e66f627cc0f004f3b70d5cafb8             7194 main/binary-amd64/Packages
+ 1f8211b7cba8c3561ee1426c57629b77             2405 main/binary-amd64/Packages.gz
 SHA1:
- 334e6d11cb476002461f71c1b6fc536c2fb45bb8             3597 main/binary-amd64/Packages
- 4b3669ed72c3f33fe35cd7c712dceb25f0bc513e             1815 main/binary-amd64/Packages.gz
+ e13f2943789fe2b76657d9f042dd1d1940751231             1100 Release
+ 218b963b9f7b217535590c7406c595c82d84b69b             7194 main/binary-amd64/Packages
+ b6c4af51a0728dfd4e6558a47b8c0cf957706ad5             2405 main/binary-amd64/Packages.gz
 SHA256:
- ca75ea082d8d79ca02971945eb19ae68708b751180a19830a052c33c5b0d5ae2             3597 main/binary-amd64/Packages
- 5a59c89b177a2d5b7c0f0e396da0433f724c71e12a8166982cbc86a6879425b1             1815 main/binary-amd64/Packages.gz
+ 828b61099cd9ad493f874bd1a9f89a2946f350fb6bbb490f85855f705bcf62e3             1100 Release
+ 6234ae8edf50009e1206aba463238916fef7a1518aca1ba4bdcd4e262722da46             7194 main/binary-amd64/Packages
+ f00bd8fe8830a08d0790b7c3108b7dbe0f8f001fb525b5645ff6a286664b1346             2405 main/binary-amd64/Packages.gz
 SHA512:
- d7aa6e1649649208bf34e70ad722585d66a5d071513d12b06e289e1809ca74f9f312a1a51a7a889fd0970ff0526287b435bf2ee2bc59750ffcd801dd902b8f78             3597 main/binary-amd64/Packages
- 62a29bdb8ef20e4f75562ee4976ee8d920f0d6ae24b9a8150d0bd946aba66f24e1bdd2af6623f801193654a2efe54a5e9d4ea4f85752bfeabf83d18241c44898             1815 main/binary-amd64/Packages.gz
+ 95dcf50cb3c3233ec9493560427deb0891a593f57d966fa7abb40d97ac210b5c18fa51c477d8e390fccf2a2d28f0de1b670cc10ce2f3cb67e799d46d3e51e97a             1100 Release
+ f9044ba036de5d0d91de28a4682f49d8b73cd74bbfad00417704aea213524ea02b46af9bbe6929b5ba15c32713ca485525b3929e090b59904c3647fa79f07aa4             7194 main/binary-amd64/Packages
+ adbbe199de5cc8334135a554fc24a62d406e274d981b9981f5fad9fa334c11bd2ef6cc977ed811e8caf72e0e365cdbc9f0d7146b47b4f5eb8bb44d420cf2e399             2405 main/binary-amd64/Packages.gz
